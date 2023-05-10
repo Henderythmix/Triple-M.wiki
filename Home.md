@@ -43,13 +43,3 @@ div .container :
  h1 ; : Is there bootstrap installed in this page?
  b : nope! but it's kinda funny I guess lol
 ```
-## Development
-to setup the project on your desktop and develop, run these
-```sh
-git clone https://github.com/Henderythmix/triple-m
-cd triple-m
-npm install
-
-npm run build # builds the javascript files to run the compiler
-npm test # runs the compilation of the example folder
-```
