@@ -24,7 +24,7 @@ MMM is a namespace containing all the components you can have access to in the p
 Object | Type | Description
 ---|---|---
 TranspileResponese | interface | The response for every function used in the compiler
-Macro | interface | The
+Macro | interface | The datatype that is inserted into the list of macros for compiling
 CreateMacro | function | The function you use to add macros to the compile process
 TranspileLine | function => TranspileResponse | Takes a single line of MMM and converts it into HTML
 TranspileFull | function => TranspileResponse | Takes a script of MMM, and converts it into HTML
