@@ -1,4 +1,3 @@
-# API
 Did you feel limited with the number of commands you can work with? did you want to create blocks that automate some of the components like a card that you can just fill in the information for? This is where the *Macros* come in, and here's how to do it.
 
 - create a file in your directory you are building from called `chunks.js` ~~to be renamed~~
