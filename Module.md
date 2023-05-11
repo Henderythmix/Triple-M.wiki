@@ -16,3 +16,15 @@ module.exports = function() {
 }
 ```
 and then whenever you want to call the macro, you just have to add to your .mmm file `SUPERMACRO {args[1]}`
+
+# MMM
+
+MMM is a namespace containing all the components you can have access to in the package.
+
+Object | Type | Description
+---|---|---
+TranspileResponese | interface | The response for every function used in the compiler
+Macro | interface | The
+CreateMacro | function | The function you use to add macros to the compile process
+TranspileLine | function => TranspileResponse | Takes a single line of MMM and converts it into HTML
+TranspileFull | function => TranspileResponse | Takes a script of MMM, and converts it into HTML
