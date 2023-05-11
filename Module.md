@@ -15,8 +15,8 @@ module.exports = function() {
     }
 }
 ```
-and then whenever you want to call the macro, you just have to add to your .mmm file `SUPERMACRO {args[1]}`
-
+and then whenever you want to call the macro, you just have to add to your .mmm file `SUPERMACRO args[1]` with args[1] being replaced with whatever
+ 
 # MMM
 
 MMM is a namespace containing all the components you can have access to in the package.
